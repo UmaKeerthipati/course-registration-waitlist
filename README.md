@@ -47,9 +47,4 @@ All state-changing methods and snapshot access are synchronized on the service i
 ## Tests
 `RegistrationServiceTest` covers available capacity, full capacity, duplicate enrollment/waitlist, FIFO promotion, prerequisite failure, invalid/repeated drops, and blank learner IDs. A focused concurrent test is omitted because the starter did not indicate concurrent deployment and the service uses a single in-process monitor; this is a known scope limitation.
 
-## Limitations / follow-up risks
-- Fixed offering and capacity; no catalog or configuration.
-- Prerequisite truth comes from caller; no external academic-record validation.
-- Memory-only persistence and one-instance locking.
-- No authentication/authorization, audit history, waitlist cancellation, or eligibility updates.
-- HTTP error mapping is intentionally simple; service results use stable codes in response bodies.
+
