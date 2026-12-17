@@ -1,0 +1,8 @@
+com\assessment\registration\model\RegistrationStatus.class
+com\assessment\registration\RegistrationApplication.class
+com\assessment\registration\api\RegistrationController.class
+com\assessment\registration\model\RegistrationRecord.class
+com\assessment\registration\model\OfferingSnapshot.class
+com\assessment\registration\api\ApiResult.class
+com\assessment\registration\api\EnrollmentRequest.class
+com\assessment\registration\service\RegistrationService.class
